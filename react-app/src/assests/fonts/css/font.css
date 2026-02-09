@@ -1,0 +1,6 @@
+@font-face {
+    font-family: 'DMSans';
+    src: url('../DMSans-VariableFont_opsz\,wght.ttf') format('truetype');
+    font-weight: 100 900; /* Define the range of weights if applicable */
+    font-style: normal;
+  }

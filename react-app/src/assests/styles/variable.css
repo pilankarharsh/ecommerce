@@ -1,0 +1,15 @@
+@import '../fonts/css/font.css';
+
+:root{
+    --font: 'DMSans', sans-serif;
+    --background-color: #fcfcfc;
+    --text-color: #1d1d1f;
+    --error-color:#F06E6D;
+    --white-color: #FFFFFF;
+    --black-color: #000000;
+    --grey-color: #00000088;
+    --light-grey-color: #00000010;
+    --secondary-color:#FF583E;
+    --indicator-background: #ffffff60;
+    --font-size: 15px;
+}
